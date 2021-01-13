@@ -6,11 +6,11 @@ Aquí en esta página explicaremos un proyecto en el cual, los diferentes desarr
          Gonzalo: Es nuestro otro desarrollador en el Departamento de String que va a ayudar a Alfonso a 
          realizar las tareas restantes
 
-         Belén: Nuestra desarrolladora encargada del Departamento de Número, realizará las tareas que se le han 
-         asignado
+         Belén: Nuestra desarrolladora encargada del Departamento de Número, realizará las tareas que se 
+         le han asignado
 
-         Daniel: Este desarrollador realizara el resto de encargo en el Departamento de Número, dando su ayuda a 
-         nuestra compañera Belén
+         Daniel: Este desarrollador realizara el resto de encargo en el Departamento de Número, dando su
+         ayuda a nuestra compañera Belén
 
-         Javier: Nuestro desarrollador encargado del Departamento de Decimales, realizando las tareas que se le 
-         asignen
+         Javier: Nuestro desarrollador encargado del Departamento de Decimales, realizando las tareas que
+         se le asignen
