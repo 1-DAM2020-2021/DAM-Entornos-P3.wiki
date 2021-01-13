@@ -1,4 +1,5 @@
-Aquí en esta página explicaremos un proyecto en el cual, los diferentes desarrolladores que tenemos se encargaran de realizar una tarea: 
+Aquí en esta página explicaremos un proyecto en el cual, los diferentes desarrolladores que tenemos se encargaran de realizar una tarea:
+
          Alfonso: Es nuestro desarrollador en la parte de realizar String debido a eso va a realizar 3 
          acciones de este Departamento
 
